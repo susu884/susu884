@@ -63,7 +63,7 @@
 
 | # | 프로젝트 | 기법 | 핵심 결과 |
 |:--:|---|:--:|---|
-| 01 | [[Main Portfolio] 4개국 쇼핑몰의 스킨케어 크림 리뷰 분석](https://github.com/susu884/work/tree/main/01.%20[Main%20Portfolio]%20Skincare%20Cream%20Review%20Data%20Analysis_Four-Country%20Online%20Malls) | 텍스트마이닝 · 로지스틱 회귀 · 머신러닝(분류) | 리뷰 6,756건 × 9개 속성, 국가 × 속성 상호작용 유의(LRT p < .001), XGBoost Test MCC 0.438 · ROC-AUC 0.813 |
+| 01 | 4개국 쇼핑몰의 스킨케어 크림 리뷰 분석](https://github.com/susu884/work/tree/main/01.%20Skincare%20Cream%20Review%20Data%20Analysis_Four-Country%20Online%20Malls) | 텍스트마이닝 · 로지스틱 회귀 · 머신러닝(분류) | 리뷰 6,756건 × 9개 속성, 국가 × 속성 상호작용 유의(LRT p < .001), XGBoost Test MCC 0.438 · ROC-AUC 0.813 |
 | 02 | [다이아몬드 가격 예측](https://github.com/susu884/work/tree/main/02.%20Diamond_Price_Prediction_linear_regression) | 선형회귀 | 중량 1% ↑ → 가격 약 1.88% ↑, RMSE 796.88달러, 원본 척도 R² 0.960 |
 | 03 | [보스턴 하우징 가격 결정 요인](https://github.com/susu884/work/tree/main/03.%20Boston_Housing_Linear_Regression) | 선형회귀 | 저소득층 비율(`LSTAT`)이 영향 1위, 조정 R² 0.748, RMSE 4.393천 달러 |
 | 04 | [사과 품질 분류](https://github.com/susu884/work/tree/main/04.%20Apple_Quality_Logistic_Regression) | 로지스틱 회귀 | 정확도 0.792, AUC 0.868, 크기(`Size`)가 영향 1위 |
